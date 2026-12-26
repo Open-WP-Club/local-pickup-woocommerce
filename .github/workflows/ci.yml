@@ -2,6 +2,8 @@ name: Plugin checks
 
 on:
   pull_request:
+  # The release package workflow runs these checks before it builds.
+  workflow_call:
 
 permissions:
   contents: read
