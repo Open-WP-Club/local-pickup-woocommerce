@@ -29,9 +29,9 @@ A WooCommerce extension for zone-aware store pickup locations with individual pr
 
 ## Requirements
 
-- WordPress 6.5+
+- WordPress 6.8+
 - WooCommerce 9.0+
-- PHP 7.4+
+- PHP 8.2+
 - The block-based checkout (the classic checkout shortcode is intentionally not supported)
 
 <!-- OPENWPCLUB_SPONSORS_START -->

@@ -9,8 +9,8 @@
  * Author URI:  https://github.com/Open-WP-Club
  * Text Domain: local-pickup-woocommerce
  * Domain Path: /languages
- * Requires at least: 6.5
- * Requires PHP: 7.4
+ * Requires at least: 6.8
+ * Requires PHP: 8.2
  * WC requires at least: 9.0
  * WC tested up to: 11.2.2
  * License: Apache-2.0
