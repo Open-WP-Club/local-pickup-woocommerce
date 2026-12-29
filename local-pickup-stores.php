@@ -28,3 +28,35 @@ define( 'LPS_URL', plugin_dir_url( __FILE__ ) );
 require_once LPS_PATH . 'includes/lps-plugin.php';
 
 LPS_Plugin::instance();
+
+/**
+ * "Keep data when the plugin is deleted", under WooCommerce > Settings > Shipping > Shipping options.
+ */
+add_filter(
+	'woocommerce_get_settings_shipping',
+	static function ( $settings, $section = '' ) {
+		if ( 'options' !== $section ) {
+			return $settings;
+		}
+		$settings[] = array(
+			'title' => __( 'Local pickup locations', 'local-pickup-woocommerce' ),
+			'type'  => 'title',
+			'id'    => 'lps_keep_data_section',
+		);
+		$settings[] = array(
+			'title'    => __( 'Uninstall', 'local-pickup-woocommerce' ),
+			'desc'     => __( 'Keep data when the plugin is deleted', 'local-pickup-woocommerce' ),
+			'desc_tip' => __( 'When unticked, deleting the plugin from the Plugins screen also removes its settings and data.', 'local-pickup-woocommerce' ),
+			'id'       => 'lps_keep_data',
+			'type'     => 'checkbox',
+			'default'  => 'no',
+		);
+		$settings[] = array(
+			'type' => 'sectionend',
+			'id'   => 'lps_keep_data_section',
+		);
+		return $settings;
+	},
+	10,
+	2
+);
