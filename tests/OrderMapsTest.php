@@ -43,9 +43,6 @@ final class OrderMapsTest extends LPS_TestCase {
 
 	private function displayData(): array {
 		$method = new ReflectionMethod( LPS_Order::class, 'get_display_data' );
-		if ( PHP_VERSION_ID < 80100 ) {
-			$method->setAccessible( true );
-		}
 		return $method->invoke( null, $this->order() );
 	}
 
