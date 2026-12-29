@@ -4,7 +4,7 @@
  * Tested up to: 7.1.4
  * Plugin URI:  https://github.com/Open-WP-Club/local-pickup-woocommerce
  * Description: Adds zone-aware store pickup locations with individual prices to the WooCommerce Checkout Block.
- * Version:     1.2.0
+ * Version:     1.3.0
  * Author:      Open WP Club contributors
  * Author URI:  https://github.com/Open-WP-Club
  * Text Domain: local-pickup-woocommerce
