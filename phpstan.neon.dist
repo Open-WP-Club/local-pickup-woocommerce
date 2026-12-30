@@ -1,0 +1,11 @@
+includes:
+	- vendor/openwpclub/dev-tools/phpstan/openwpclub.neon
+	- phpstan-baseline.neon
+
+parameters:
+	paths:
+		- local-pickup-stores.php
+		- uninstall.php
+		- includes
+	scanFiles:
+		- vendor/php-stubs/woocommerce-stubs/woocommerce-stubs.php

@@ -1,26 +1,39 @@
 {
-  "name": "open-wp-club/local-pickup-woocommerce",
-  "description": "Zone-aware local pickup locations for the WooCommerce Checkout Block.",
-  "type": "wordpress-plugin",
-  "license": "Apache-2.0",
-  "require": {
-    "php": ">=8.2"
-  },
-  "require-dev": {
-    "phpunit/phpunit": "^9.6",
-    "wp-coding-standards/wpcs": "^3.2"
-  },
-  "scripts": {
-    "test": "phpunit",
-    "lint:php": "phpcs"
-  },
-  "config": {
-    "allow-plugins": {
-      "dealerdirect/phpcodesniffer-composer-installer": true
+    "name": "open-wp-club/local-pickup-woocommerce",
+    "description": "Zone-aware local pickup locations for the WooCommerce Checkout Block.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.2"
     },
-    "platform": {
-      "php": "8.2.0"
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/Open-WP-Club/dev-tools",
+            "no-api": true
+        }
+    ],
+    "require-dev": {
+        "openwpclub/dev-tools": "^1.1",
+        "php-stubs/woocommerce-stubs": "^11.3",
+        "phpunit/phpunit": "^9.6",
+        "wp-coding-standards/wpcs": "^3.2"
     },
-    "sort-packages": true
-  }
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "digitalrevolution/php-codesniffer-baseline": true
+        },
+        "platform": {
+            "php": "8.2.0"
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint:php": "phpcs",
+        "check": "owc-check",
+        "post-install-cmd": "test ! -f vendor/bin/owc-hooks || vendor/bin/owc-hooks install",
+        "post-update-cmd": "test ! -f vendor/bin/owc-hooks || vendor/bin/owc-hooks install"
+    }
 }

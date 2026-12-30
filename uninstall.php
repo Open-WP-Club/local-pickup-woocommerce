@@ -47,7 +47,12 @@ function lps_uninstall_site() {
 }
 
 if ( is_multisite() ) {
-	foreach ( get_sites( array( 'fields' => 'ids', 'number' => 0 ) ) as $lps_site_id ) {
+	foreach ( get_sites(
+		array(
+			'fields' => 'ids',
+			'number' => 0,
+		)
+	) as $lps_site_id ) {
 		switch_to_blog( $lps_site_id );
 		lps_uninstall_site();
 		restore_current_blog();

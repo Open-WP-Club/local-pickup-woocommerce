@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpcs-baseline version="3.13.6">
+<violation file="includes/lps-locations.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="9166a7b7093b6ef318e436c6b16866e360ab4381"/>
+<violation file="includes/lps-locations.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedClassFound" signature="be21e9836818c7d4584a5baa1a789e7c20caf222"/>
+<violation file="includes/lps-locations.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="9166a7b7093b6ef318e436c6b16866e360ab4381"/>
+<violation file="includes/lps-order.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="9166a7b7093b6ef318e436c6b16866e360ab4381"/>
+<violation file="includes/lps-order.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedClassFound" signature="bb55abf047766f6ba07b798b932a51a5c52f533f"/>
+<violation file="includes/lps-order.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="9166a7b7093b6ef318e436c6b16866e360ab4381"/>
+<violation file="includes/lps-plugin.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="9166a7b7093b6ef318e436c6b16866e360ab4381"/>
+<violation file="includes/lps-plugin.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedClassFound" signature="4d89335f05bd8648d391b1e6446c9934e0bc120a"/>
+<violation file="includes/lps-plugin.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="9166a7b7093b6ef318e436c6b16866e360ab4381"/>
+<violation file="includes/lps-shipping-method.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="9166a7b7093b6ef318e436c6b16866e360ab4381"/>
+<violation file="includes/lps-shipping-method.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedClassFound" signature="6fb1fb76d1753d9557eb0b1dbc6b473ace9fcccb"/>
+<violation file="includes/lps-shipping-method.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="9166a7b7093b6ef318e436c6b16866e360ab4381"/>
+<violation file="local-pickup-stores.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="462ffa886788225ae695c6fc3a9a82e1c8bd2947"/>
+<violation file="local-pickup-stores.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="6d224893a4af3236bf4fc79caf52dc343c23a522"/>
+<violation file="local-pickup-stores.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="6eadcabcf8061b063eb550571c3417bfb50e7f3b"/>
+<violation file="local-pickup-stores.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="938031e465269e7a19346a307d546ceabadb5e47"/>
+<violation file="local-pickup-stores.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="uninstall.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedFunctionFound" signature="8ccc11c8c1baf695c9b9bb0a2c885c25f0c10f72"/>
+<violation file="uninstall.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound" signature="90e022f04883fee509951dc8fd51b564caa38364"/>
+<violation file="uninstall.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+</phpcs-baseline>
+

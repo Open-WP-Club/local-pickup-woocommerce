@@ -4,3 +4,5 @@
 /.phpunit.result.cache
 /*.zip
 .DS_Store
+coverage/
+.phpunit.cache/

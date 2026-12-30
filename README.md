@@ -52,7 +52,7 @@ Clearly labelled promotional campaigns, separate from our supporters.
 
 ## License
 
-[Apache License 2.0](LICENSE)
+GPL v2 or later. See [LICENSE](LICENSE).
 
 ## Development checks
 
