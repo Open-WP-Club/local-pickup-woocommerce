@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<ruleset name="local-pickup-woocommerce">
+	<description>Coding standard for local-pickup-woocommerce: the shared Open WP Club rules.</description>
+
+	<file>local-pickup-stores.php</file>
+	<file>uninstall.php</file>
+	<file>includes</file>
+
+	<rule ref="OpenWPClub"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="local-pickup-woocommerce"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="lps"/>
+				<element value="local_pickup_woocommerce"/>
+			</property>
+		</properties>
+	</rule>
+	<!-- wc_format_decimal() keeps only a decimal number. -->
+	<rule ref="WordPress.Security.ValidatedSanitizedInput">
+		<properties>
+			<property name="customSanitizingFunctions" type="array">
+				<element value="wc_format_decimal"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>
